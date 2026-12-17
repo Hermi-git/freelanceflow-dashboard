@@ -97,3 +97,25 @@ export function getDeadlineStatus(date: Date): 'overdue' | 'today' | 'soon' | 'f
   }
   return 'future';
 }
+
+/**
+ * Format chart Y-axis currency values (e.g., $8.5k)
+ */
+export function formatChartCurrency(value: number): string {
+  if (value >= 1000) {
+    return `$${(value / 1000).toFixed(1)}k`;
+  }
+  return `$${value}`;
+}
+
+/**
+ * Format tooltip currency (full amount with commas)
+ */
+export function formatTooltipCurrency(value: number): string {
+  return new Intl.NumberFormat('en-US', {
+    style: 'currency',
+    currency: 'USD',
+    minimumFractionDigits: 0,
+    maximumFractionDigits: 0,
+  }).format(value);
+}
