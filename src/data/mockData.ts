@@ -356,3 +356,40 @@ export const currentUser: UserProfile = {
   role: 'Business Owner',
 };
 
+// Monthly earnings data
+export interface MonthlyEarning {
+  month: string;
+  earnings: number;
+  expenses?: number;
+}
+
+export const monthlyEarnings: MonthlyEarning[] = [
+  { month: 'Jan', earnings: 8500, expenses: 3200 },
+  { month: 'Feb', earnings: 9200, expenses: 3500 },
+  { month: 'Mar', earnings: 7800, expenses: 2900 },
+  { month: 'Apr', earnings: 10500, expenses: 4100 },
+  { month: 'May', earnings: 9800, expenses: 3700 },
+  { month: 'Jun', earnings: 11200, expenses: 4300 },
+  { month: 'Jul', earnings: 8900, expenses: 3400 },
+  { month: 'Aug', earnings: 10800, expenses: 4200 },
+  { month: 'Sep', earnings: 9500, expenses: 3600 },
+  { month: 'Oct', earnings: 11000, expenses: 4500 },
+  { month: 'Nov', earnings: 10200, expenses: 3900 },
+  { month: 'Dec', earnings: 12000, expenses: 4800 },
+];
+
+// Task type distribution
+export interface TaskTypeData {
+  name: string;
+  value: number;
+  color: string;
+}
+
+export const taskTypeDistribution: TaskTypeData[] = [
+  { name: 'Design', value: 35, color: '#6366F1' },      // Primary
+  { name: 'Development', value: 45, color: '#059669' }, // Accent
+  { name: 'Marketing', value: 15, color: '#F59E0B' },   // Warning
+  { name: 'Consulting', value: 5, color: '#8B5CF6' },   // Purple
+];
+
+
