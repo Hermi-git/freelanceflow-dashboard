@@ -7,8 +7,11 @@ import {
 } from '@phosphor-icons/react';
 import StatsCard from '../components/dashboard/StatsCard';
 import ActivityList from '../components/dashboard/ActivityList';
+import MonthlyEarningsChart from '../components/dashboard/MonthlyEarningsChart';
+import TaskTypePieChart from '../components/dashboard/TaskTypePieChart';
 import SectionCard from '../components/ui/SectionCard';
-import { summaryMetrics, recentActivities } from '../data/mockData';
+import ChartCard from '../components/ui/ChartCard';
+import { summaryMetrics, recentActivities, monthlyEarnings, taskTypeDistribution } from '../data/mockData';
 
 export default function Dashboard() {
   useEffect(() => {
@@ -47,6 +50,25 @@ export default function Dashboard() {
             colorScheme={metric.color}
           />
         ))}
+      </div>
+
+      {/* Charts Section */}
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        {/* Monthly Earnings Chart */}
+        <ChartCard
+          title="Monthly Earnings"
+          subtitle="Revenue trends over the past 12 months"
+        >
+          <MonthlyEarningsChart data={monthlyEarnings} />
+        </ChartCard>
+
+        {/* Task Type Distribution Chart */}
+        <ChartCard
+          title="Task Distribution"
+          subtitle="Breakdown of work by category"
+        >
+          <TaskTypePieChart data={taskTypeDistribution} />
+        </ChartCard>
       </div>
 
       {/* Recent Activity Section */}
