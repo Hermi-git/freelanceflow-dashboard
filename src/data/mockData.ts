@@ -330,3 +330,29 @@ export const projects: Project[] = [
     description: 'AI-powered customer support chatbot with NLP',
   },
 ];
+
+// User profile interface
+export interface UserProfile {
+  id: string;
+  firstName: string;
+  lastName: string;
+  email: string;
+  avatar?: string;
+  joinedDate: Date;
+  phone?: string;
+  company?: string;
+  role?: string;
+}
+
+// Current user mock data
+export const currentUser: UserProfile = {
+  id: 'user-001',
+  firstName: 'John',
+  lastName: 'Doe',
+  email: 'john.doe@example.com',
+  joinedDate: new Date('2024-01-15'),
+  phone: '+1 (555) 123-4567',
+  company: 'FreelanceFlow LLC',
+  role: 'Business Owner',
+};
+
