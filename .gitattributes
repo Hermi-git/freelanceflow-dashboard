@@ -46,3 +46,4 @@ LICENSE text eol=lf
 *.eot binary
 *.otf binary
 *.pdf binary
+.kiro/skills/ui-ux-pro-max/** linguist-vendored
