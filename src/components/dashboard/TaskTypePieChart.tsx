@@ -45,7 +45,7 @@ function renderLabel(props: { name?: string; value?: number; percent?: number })
 export default function TaskTypePieChart({ data, height = 300 }: TaskTypePieChartProps) {
   return (
     <div aria-label="Task type distribution pie chart showing percentage breakdown by category">
-      <ResponsiveContainer width="100%" height={height}>
+      <ResponsiveContainer width="100%" height={height} minHeight={250}>
         <PieChart>
           <Pie
             data={data}

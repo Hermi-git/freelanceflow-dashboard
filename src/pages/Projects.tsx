@@ -25,13 +25,13 @@ export default function Projects() {
   };
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-4 sm:space-y-6">
       {/* Page Header */}
       <div>
-        <h1 className="text-3xl font-heading font-semibold text-foreground mb-2">
+        <h1 className="text-2xl sm:text-3xl font-heading font-semibold text-foreground mb-2">
           Projects
         </h1>
-        <p className="text-muted-foreground">
+        <p className="text-sm sm:text-base text-muted-foreground">
           Manage your client projects and track progress
         </p>
       </div>

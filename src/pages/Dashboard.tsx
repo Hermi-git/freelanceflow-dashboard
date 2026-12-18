@@ -27,19 +27,19 @@ export default function Dashboard() {
   };
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-4 sm:space-y-6">
       {/* Page Header */}
       <div>
-        <h1 className="text-3xl font-heading font-semibold text-foreground mb-2">
+        <h1 className="text-2xl sm:text-3xl font-heading font-semibold text-foreground mb-2">
           Dashboard Overview
         </h1>
-        <p className="text-muted-foreground">
+        <p className="text-sm sm:text-base text-muted-foreground">
           Welcome back! Here's what's happening with your freelance business.
         </p>
       </div>
 
       {/* Stats Cards Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
         {summaryMetrics.map((metric) => (
           <StatsCard
             key={metric.id}
@@ -53,7 +53,7 @@ export default function Dashboard() {
       </div>
 
       {/* Charts Section */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6">
         {/* Monthly Earnings Chart */}
         <ChartCard
           title="Monthly Earnings"

@@ -30,7 +30,7 @@ export default function TopBar({ onMenuClick }: TopBarProps) {
         </button>
 
         {/* Center: Page title */}
-        <h1 className="text-xl font-heading font-semibold text-foreground lg:text-2xl">
+        <h1 className="text-lg sm:text-xl lg:text-2xl font-heading font-semibold text-foreground truncate px-2">
           {pageTitle}
         </h1>
 

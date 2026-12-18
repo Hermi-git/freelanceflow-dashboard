@@ -91,7 +91,7 @@ export default function NotificationDropdown() {
       {isOpen && (
         <div
           ref={dropdownRef}
-          className="absolute right-0 mt-2 w-80 md:w-96 bg-card border border-border rounded-xl shadow-lg z-50 overflow-hidden animate-fadeSlideDown"
+          className="fixed sm:absolute right-0 left-0 sm:left-auto mt-2 mx-4 sm:mx-0 sm:w-80 md:w-96 bg-card border border-border rounded-xl shadow-lg z-50 overflow-hidden animate-fadeSlideDown"
           role="menu"
           aria-label="Notifications menu"
         >

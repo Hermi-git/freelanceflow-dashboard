@@ -21,9 +21,9 @@ const colorClasses = {
 
 export default function StatsCard({ label, value, change, icon, colorScheme }: StatsCardProps) {
   return (
-    <div className="bg-card border border-border rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow duration-200">
-      <div className="flex items-start justify-between mb-4">
-        <div className={`w-12 h-12 rounded-full flex items-center justify-center ${colorClasses[colorScheme]}`}>
+    <div className="bg-card border border-border rounded-xl p-4 sm:p-6 shadow-sm hover:shadow-md transition-shadow duration-200">
+      <div className="flex items-start justify-between mb-3 sm:mb-4">
+        <div className={`w-10 h-10 sm:w-12 sm:h-12 rounded-full flex items-center justify-center ${colorClasses[colorScheme]}`}>
           {icon}
         </div>
         {change && (
@@ -43,10 +43,10 @@ export default function StatsCard({ label, value, change, icon, colorScheme }: S
       </div>
       
       <div className="space-y-1">
-        <p className="text-3xl font-heading font-bold text-foreground">
+        <p className="text-2xl sm:text-3xl font-heading font-bold text-foreground">
           {value}
         </p>
-        <p className="text-sm text-muted-foreground font-sans">
+        <p className="text-xs sm:text-sm text-muted-foreground font-sans">
           {label}
         </p>
       </div>
