@@ -1,5 +1,6 @@
 import { useLocation } from 'react-router-dom';
 import { List, User } from '@phosphor-icons/react';
+import NotificationDropdown from './NotificationDropdown';
 
 interface TopBarProps {
   onMenuClick: () => void;
@@ -33,10 +34,10 @@ export default function TopBar({ onMenuClick }: TopBarProps) {
           {pageTitle}
         </h1>
 
-        {/* Right: User avatar placeholder */}
-        <div className="flex items-center gap-4">
-          {/* Notification placeholder */}
-          <div className="w-10 h-10" aria-hidden="true" />
+        {/* Right: Notifications and User */}
+        <div className="flex items-center gap-3">
+          {/* Notification Dropdown */}
+          <NotificationDropdown />
           
           {/* User avatar placeholder */}
           <button

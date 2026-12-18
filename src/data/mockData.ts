@@ -392,4 +392,16 @@ export const taskTypeDistribution: TaskTypeData[] = [
   { name: 'Consulting', value: 5, color: '#8B5CF6' },   // Purple
 ];
 
+// Notification utility functions
+export function getRecentNotifications(count: number = 3): Activity[] {
+  return [...recentActivities] // Copy to avoid mutation
+    .sort((a, b) => b.timestamp.getTime() - a.timestamp.getTime())
+    .slice(0, count);
+}
+
+export function getUnreadCount(): number {
+  return recentActivities.filter(activity => activity.read === false).length;
+}
+
+
 

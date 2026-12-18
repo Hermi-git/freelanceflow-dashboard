@@ -18,3 +18,38 @@
     min-height: 100vh;
   }
 }
+
+@layer utilities {
+  /* Animation for notification dropdown */
+  @keyframes fadeSlideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fadeSlideDown {
+    animation: fadeSlideDown 200ms ease-out;
+  }
+}
+
+/* Base Styles */
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  body {
+    @apply font-sans text-foreground bg-background;
+    line-height: 1.5;
+  }
+  
+  #root {
+    min-height: 100vh;
+  }
+}
