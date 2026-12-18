@@ -42,7 +42,7 @@ function CustomTooltip(props: CustomTooltipProps) {
 export default function MonthlyEarningsChart({ data, height = 300 }: MonthlyEarningsChartProps) {
   return (
     <div aria-label="Monthly earnings bar chart showing revenue from January to December">
-      <ResponsiveContainer width="100%" height={height}>
+      <ResponsiveContainer width="100%" height={height} minHeight={250}>
         <BarChart
           data={data}
           margin={{ top: 20, right: 20, left: 0, bottom: 5 }}

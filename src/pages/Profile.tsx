@@ -99,13 +99,13 @@ export default function Profile() {
   };
 
   return (
-    <div className="space-y-6 max-w-3xl mx-auto">
+    <div className="space-y-4 sm:space-y-6 max-w-3xl mx-auto">
       {/* Page Header */}
       <div>
-        <h1 className="text-3xl font-heading font-semibold text-foreground mb-2">
+        <h1 className="text-2xl sm:text-3xl font-heading font-semibold text-foreground mb-2">
           Profile Settings
         </h1>
-        <p className="text-muted-foreground">
+        <p className="text-sm sm:text-base text-muted-foreground">
           Manage your account information and preferences
         </p>
       </div>
